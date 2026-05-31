@@ -30,7 +30,7 @@ os.makedirs(UPLOAD_BOTS_DIR, exist_ok=True, mode=0o755)
 os.makedirs(IROTECH_DIR, exist_ok=True, mode=0o755)
 
 # Environment variables with YOUR TOKEN (Railway सेटिंग्स में सेट करें)
-TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '8954856442:AAHrQhiqQ7n81q_9wM9vx8-q-W0qyJU67Qg')
+TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '8988863871:AAGNw224KurkJQASDvRaLwhkXYah6VBL96s')
 OWNER_ID = int(os.environ.get('OWNER_ID', 8420590053))
 ADMIN_ID = int(os.environ.get('ADMIN_ID', 6650888707))
 YOUR_USERNAME = os.environ.get('YOUR_USERNAME', '@SegsyToxic')
